@@ -1,3 +1,8 @@
+# Version 1.0.62
+
+* Updating fast_tls to version 1.1.27.
+* Updating stun to version 1.2.24.
+
 # Version 1.0.61
 
 * Updating stun to version 1.2.23.
